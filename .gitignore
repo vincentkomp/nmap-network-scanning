@@ -1,0 +1,10 @@
+raw/
+*.xml
+*.gnmap
+*.nmap
+*.pcap
+*.rdp
+*.pem
+*.key
+.env
+Thumbs.db
