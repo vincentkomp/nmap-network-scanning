@@ -15,9 +15,9 @@ to validate scanner results instead of trusting them.
 
 ## Key findings
 - A ping sweep found 15 live devices and I was able to identify 7 immediately and 8 were left as unidentified
-- The default scan checks only the 1000 most common ports and found 4 open but the scan that scanned all 65,535 ports found 9 open and 1 unfiltered. 5 of the open ports were
+- The default scan checks only the 1000 most common ports and found 4 open but the scan that scanned all 65,535 ports found 9 open and 1 filtered. 5 of the open ports were
 high numbered ones that the default scan never touched/looked for
-- Service detection named my devices UPnP service as a device model I don't own in the results but later tests found that that the software was a MiniPUnP which is an 
+- Service detection named my devices MiniUPnP service as a device model I don't own in the results but later tests found that that the software was a MiniPUnP which is an 
 open source service that many devices share and the hostname, MAC vendor, and login page all agreed with that. I treated the scanners answer as a lead and not a fact.
 - I ran Nmap's vulnerability scripts against my own device and three SMB checks ran and no vulnerabilities were flagged. One reported not vulnerable and two errored. I
 recorded the errors as inconclusive instead of passes, then checked my devices SMB settings with PowerShell. SMB version 1 is off, which is consistent with the errors but
